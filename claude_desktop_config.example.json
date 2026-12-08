@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "commercepilot": {
+      "command": "D:\\MCP\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\MCP\\mcp_server\\server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "D:\\MCP",
+        "DATABASE_URL": "postgresql+psycopg://postgres:commercepilot@localhost:5433/commercepilot"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commercepilot"
+version = "0.1.0"
+description = "AI-powered E-commerce Growth & Intelligence MCP Server"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "sqlalchemy>=2.0.30",
+    "psycopg[binary]>=3.2.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "lightgbm>=4.3.0",
+    "xgboost>=2.1.0",
+    "joblib>=1.4.0",
+]
+
+[project.scripts]
+commercepilot-mcp = "mcp_server.server:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

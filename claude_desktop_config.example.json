@@ -7,7 +7,7 @@
       ],
       "env": {
         "PYTHONPATH": "D:\\MCP",
-        "DATABASE_URL": "postgresql+psycopg://postgres:commercepilot@localhost:5433/commercepilot"
+        "DATABASE_URL": "postgresql+psycopg://postgres:commercepilot@127.0.0.1:5433/commercepilot"
       }
     }
   }
